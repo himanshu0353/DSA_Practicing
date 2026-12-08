@@ -1,18 +1,20 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
+        hashmap = {}
         if len(s) != len(t):
             return False
-        hashmap = {}
-        for si in s:
-            hashmap[si] = hashmap.get(si, 0) + 1
-
-        for ti in t:
-            if ti not in hashmap:
+        for ss in s:
+            hashmap[ss] = hashmap.get(ss, 0) + 1
+        
+        for tt in t:
+            if tt not in hashmap:
                 return False
             
-            hashmap[ti] -= 1
+            hashmap[tt] = hashmap[tt] - 1
 
-            if hashmap[ti] < 0:
+            if hashmap[tt] < 0:
                 return False
-            
         return True
+            
+
+            
