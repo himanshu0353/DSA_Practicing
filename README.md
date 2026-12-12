@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/himanshu0353/DSA_Practicing/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/himanshu0353/DSA_Practicing/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/himanshu0353/DSA_Practicing/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshu0353/DSA_Practicing/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/himanshu0353/DSA_Practicing/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/himanshu0353/DSA_Practicing/tree/master/0643-maximum-average-subarray-i) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/himanshu0353/DSA_Practicing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/himanshu0353/DSA_Practicing/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/himanshu0353/DSA_Practicing/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshu0353/DSA_Practicing/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/himanshu0353/DSA_Practicing/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/himanshu0353/DSA_Practicing/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/himanshu0353/DSA_Practicing/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/himanshu0353/DSA_Practicing/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshu0353/DSA_Practicing/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/himanshu0353/DSA_Practicing/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/himanshu0353/DSA_Practicing/tree/master/0567-permutation-in-string) |
@@ -96,10 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/himanshu0353/DSA_Practicing/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/himanshu0353/DSA_Practicing/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -108,4 +113,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/himanshu0353/DSA_Practicing/tree/master/0128-longest-consecutive-sequence) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/himanshu0353/DSA_Practicing/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
